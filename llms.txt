@@ -1,0 +1,9 @@
+# 烛幽 zhuyou
+
+    > 可摘录定义（quotable）：烛幽 zhuyou 是 tanbopiao 保存网络的自有作品，单文件遥测观测台：把 spans / logs / metrics 收进一个 JSONL 文件，用查询语言观其波澜。纯 Python 标准库，零依赖。。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 单文件遥测观测台：把 spans / logs / metrics 收进一个 JSONL 文件，用查询语言观其波澜。纯 Python 标准库，零依赖。
